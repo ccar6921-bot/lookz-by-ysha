@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOOKZ BY YSHA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Roboto', sans-serif; background:#111; color:#fff; scroll-behavior:smooth; }
+    a { text-decoration:none; color:inherit; }
+
+    nav {
+      position:fixed; top:0; width:100%; z-index:100;
+      display:flex; justify-content:space-between; align-items:center;
+      padding:15px 50px; background:rgba(34,34,34,.95);
+    }
+    nav .logo { font-family:'Playfair Display', serif; font-size:1.5rem; font-weight:700; }
+    nav ul { list-style:none; display:flex; gap:30px; }
+    nav ul li a:hover { border-bottom:2px solid #fff; }
+
+    .hero {
+      height:100vh;
+      background:url('https://via.placeholder.com/1920x1080') center/cover no-repeat;
+      display:flex; flex-direction:column; justify-content:center; align-items:center;
+      text-align:center; padding-top:80px;
+    }
+    .hero h1 { font-family:'Playfair Display', serif; font-size:4rem; margin-bottom:20px; }
+    .hero p { max-width:600px; margin-bottom:30px; }
+    .hero button {
+      padding:15px 40px; background:transparent; color:#fff;
+      border:2px solid #fff; cursor:pointer;
+    }
+    .hero button:hover { background:#fff; color:#111; }
+
+    .services {
+      background:#f5f0e6; color:#111;
+      padding:80px 20px; text-align:center;
+    }
+    .services h2 {
+      font-family:'Playfair Display', serif;
+      font-size:2.5rem; margin-bottom:50px;
+      border-bottom:2px solid #111; display:inline-block;
+    }
+    .service-list {
+      display:flex; flex-wrap:wrap; justify-content:center; gap:30px;
+    }
+    .service-item {
+      background:#fff; width:220px; padding:25px;
+      border-radius:15px;
+      box-shadow:0 10px 25px rgba(0,0,0,.15);
+    }
+    .service-item h3 {
+      font-family:'Playfair Display', serif;
+      margin-bottom:10px;
+    }
+
+    .content {
+      background:#1a1a1a;
+      padding:80px 20px; text-align:center;
+    }
+    .content h2 {
+      font-family:'Playfair Display', serif;
+      max-width:800px; margin:auto;
+    }
+
+    #appointment {
+      background:#222;
+      padding:80px 20px; text-align:center;
+    }
+    #appointment h2 {
+      font-family:'Playfair Display', serif;
+      font-size:2.5rem; margin-bottom:30px;
+    }
+    #appointment iframe {
+      width:100%; height:900px; border:none;
+    }
+
+    footer {
+      background:#222; text-align:center;
+      padding:40px 20px;
+    }
+    footer p { margin:8px 0; }
+
+    @media(max-width:768px){
+      .hero h1 { font-size:2.5rem; }
+      #appointment iframe { height:1200px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">LOOKZ BY YSHA</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#looks">Lookz</a></li>
+    <li><a href="#appointment">Book Now</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="home">
+  <h1>Makeup Services</h1>
+  <p>Experience Ysha's makeup services for every occasion — from pageants to bridal looks.</p>
+  <button onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">
+    BOOK AN APPOINTMENT
+  </button>
+</section>
+
+<section class="services" id="services">
+  <h2>Our Services</h2>
+  <div class="service-list">
+
+    <div class="service-list">
+
+  <div class="service-item"><h3>Pageant Makeup</h3><p>₱849</p></div>
+  <div class="service-item"><h3>Photoshoot Makeup</h3><p>₱799</p></div>
+  <div class="service-item"><h3>Hair Styling</h3><p>₱150+</p></div>
+  <div class="service-item"><h3>Bridal Makeup</h3><p>₱999</p></div>
+  <div class="service-item"><h3>Debutant Makeup</h3><p>₱799</p></div>
+  <div class="service-item">
+    <h3>Dress Rental</h3>
+    <p><a href="https://www.facebook.com/whois.ysha" target="_blank" style="color:#111; text-decoration:underline;">Contact for pricing</a></p>
+  </div>
+
+</div>
+
+  </div>
+</section>
+
+<section class="content" id="looks">
+  <h2>Our makeup services cater to every occasion, ensuring you feel confident and radiant.</h2>
+</section>
+
+<section id="appointment">
+  <h2>Book an Appointment</h2>
+  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf5JYM7jBnQhQLdEJpNpJ-m2GU8tzPvZ_Jv2USBXAhp-rRTFQ/viewform?embedded=true"></iframe>
+</section>
+
+<footer id="contact">
+  <h3 style="font-family:'Playfair Display', serif;">Contact Information</h3>
+
+  <p><strong>Phone:</strong> <a href="tel:09508327492">0950 832 7492</a></p>
+  <p><strong>Email:</strong> <a href="mailto:estreracrishaneil@gmail.com">estreracrishaneil@gmail.com</a></p>
+  <p><strong>Address:</strong> Caanawan</p>
+
+  <br>
+
+  <p><strong>Handling Fee:</strong> ₱99</p>
+  <p><strong>Retouch Fee:</strong> ₱75 / hour</p>
+  <p><strong>Fare:</strong> Covered by client</p>
+
+  <br>
+
+  <p>© 2026 LOOKZ BY YSHA. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
